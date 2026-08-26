@@ -1,0 +1,6 @@
+{
+  "name": "XMRig Miner",
+  "description": "XMRig crypto mining monitor, rig telemetry controller, pool dashboard, and RandomX profitability calculator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
